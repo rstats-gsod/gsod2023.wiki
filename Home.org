@@ -1,3 +1,7 @@
+NOTICE: We decided not to put in a proposal for Google Season of Docs this year. If you would like to contribute to documentation in R packages, we refer you to the [[https://www.r-consortium.org/announcement/2023/03/16/kaizen-project-for-r-package-documentation][Kaizen Project for R Package Documentation]] which award grants for projects to improve the documentation of “essential” R or Bioconductor packages. If you are interested in contributing to documentation in base R on a voluntary basis, we refer you to the R Development Guide, particular the section on [[https://contributor.r-project.org/rdevguide/Doc.html#helping-with-documentation][helping with documentation]].
+
+-----
+
 Welcome to the GSoD 2023 wiki, which will be the central hub of information about the R Project participation in the Google Season of Docs (GSoD) 2023. 
 
 Administrators are Heather Turner <heather.turner@r-project.org>.
